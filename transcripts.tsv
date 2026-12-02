@@ -1,0 +1,222 @@
+file	transcript (auto, whisper base.en)
+Armoury_Attack.wav	The armory is under attack.
+Armoury_Destroyed.wav	The armory has been destroyed.
+Burning_01.wav	The enemy is burning our farms.
+Burning_02.wav	The enemy is burning our quarries.
+Burning_03.wav	The enemy is burning our minds.
+Burning_04.wav	The enemy is burning our pitch rigs.
+Burning_05.wav	The enemy is burning our castle.
+Burning_06.wav	The enemy is burning our woodcutters.
+Enemy_Attack2.wav	Outlying villages have seen a band of the rats' troops heading this way.
+Enemy_attack17.wav	A small party of infidels are heading to the castle.
+Enemy_attack18.wav	Outlying villages have seen infidels hitting this way.
+Enemy_attack19.wav	Scout's report, a large force of the infidel, marching towards us.
+Enemy_attack20.wav	Danger my lord, a massive army of the Enfidl, will soon be upon us.
+Enemy_attack21.wav	A small party of Arabian troops are heading to the castle.
+Enemy_attack22.wav	Outlying villages have seen Arabian soldiers heading this way.
+Enemy_attack_23.wav	Scouts report a large Arabian force marching towards us.
+Enemy_attack_24.wav	danger my lord, and massive Arabian army will soon be upon us.
+Food_Double.wav	Double rations, great!
+Food_Extra.wav	Extra rations!
+Food_Falling.wav	Our food stocks are dwindling, my liege.
+Food_Growing.wav	Our granary stocks are growing, Sire.
+Food_Half.wav	Oh, I have rations.
+Food_None.wav	What? No food?
+Food_Normal.wav	Normal rations.
+Food_Warning1.wav	Food stocks are falling, my liege.
+Food_Warning2.wav	Granary stocks are very low Sire.
+Food_Warning3.wav	We are almost out of food sire.
+Food_Warning4.wav	No food distributed this month.
+Food_Warning5.wav	The granary is empty, Sire.
+Game_Paused.wav	Game paused.
+Game_Running.wav	Game running.
+General_Fear1.wav	You are truly the cruelest tyrant in the kingdom, your lordship.
+General_Fear10.wav	You are worshipped as the kindest man in all the kingdom, my liege.
+General_Fear2.wav	The people tremble at the very mention of your name, Sire.
+General_Fear3.wav	The people are very scared of you, Malish.
+General_Fear4.wav	The people are frightened of you, my lord.
+General_Fear5.wav	The people are a little afraid of you, my lord.
+General_Fear6.wav	The people trust you, my lord.
+General_Fear7.wav	That people are not afraid of you at all, my lord.
+General_Fear8.wav	The people think you are really, really nice, Sire.
+General_Fear9.wav	The people think you are fantastically.
+General_Gatehouse.wav	We have gained control of the gatehouse sire.
+General_Loading.wav	Loading.
+General_Message1.wav	A message, Lord.
+General_Message10.wav	Exit strong hold.
+General_Message11.wav	Overwrite this saved game.
+General_Message12.wav	You have chainmail, my lord.
+General_Message13.wav	You have been playing a very long time, Sire.
+General_Message14.wav	It's very late, Sire, aren't you tired?
+General_Message15.wav	My Lord, you have not slept for days.
+General_Message16.wav	What about a snack, my liege?
+General_Message17.wav	Merry Christmas, my liege!
+General_Message18.wav	Only 10 more shopping days till Christmas, my lord.
+General_Message19.wav	Firefly Studios.
+General_Message2.wav	a message from your advisor.
+General_Message20.wav	Crusader.
+General_Message21.wav	stronghold crusader.
+General_Message22.wav	Pressing the spacebar will flatten castle walls and towers.
+General_Message23.wav	A message from the rat.
+General_Message24.wav	a message from the snake.
+General_Message25.wav	A message from the pig.
+General_Message26.wav	A message from the wolf.
+General_Message27.wav	A message from Saladin.
+General_Message28.wav	A message from the caliph.
+General_Message29.wav	A message from the Sultan.
+General_Message3.wav	A message from your scribe.
+General_Message30.wav	A message from the Lionheart.
+General_Message31.wav	A message from Emperor Frederick.
+General_Message32.wav	A message from King Philip.
+General_Message33.wav	A message from the was here.
+General_Message34.wav	A message from the EMEA.
+General_Message35.wav	A message from the Nazir.
+General_Message36.wav	A message from the sheriff.
+General_Message37.wav	A message from the Marshall.
+General_Message38.wav	A message from the Abbot.
+General_Message39.wav	A message from the hog.
+General_Message4.wav	A message from the rat.
+General_Message40.wav	A message from the Boar.
+General_Message41.wav	A message from the Stote.
+General_Message42.wav	A message from the Weasel.
+General_Message43.wav	A message from the ferret.
+General_Message5.wav	A message from the snake.
+General_Message6.wav	A message from the pig.
+General_Message7.wav	A message from the wolf.
+General_Quitgame.wav	Retire my lord.
+General_Saving.wav	Saving.
+General_Startgame.wav	Greetings, Sire. The desert awaits you.
+General_Victory1.wav	Victory!
+General_Victory2.wav	We are victorious, Sire!
+General_Victory3.wav	We have captured the castle, my lord.
+General_Victory4.wav	The castle is ours, my lord.
+General_Victory5.wav	We have taken control of the castle sire.
+General_Victory6.wav	We have survived the enemy's onslaught.
+General_Victory7.wav	The enemy are vanquished.
+General_Victory8.wav	The castle has held firm.
+General_Warning1.wav	The load has been killed.
+General_Warning10.wav	We are under attack.
+General_Warning11.wav	The enemy is filling in the moat, my lord.
+General_Warning12.wav	The Lord is under attack.
+General_Warning13.wav	The enemy is hurling diseased carcasses into our castle.
+General_Warning15.wav	The enemy has breached the walls!
+General_Warning16.wav	Buildings are on fire, Sire.
+General_Warning17.wav	Lions are attacking my leisure.
+General_Warning18.wav	assassins are scaling the walls, Sire.
+General_Warning19.wav	We have lost control of a gatehouse, my lord.
+General_Warning2.wav	You have been defeated.
+General_Warning3.wav	The enemy are attacking the keep.
+General_Warning4.wav	The enemy are inside the castle.
+General_Warning5.wav	The enemy has a siege tower at our walls.
+General_Warning6.wav	The enemy's ram is destroying our gatehouse.
+General_Warning7.wav	The enemy's ladders are on our walls.
+General_Warning9.wav	A bear is attacking our people.
+Granary_Attack.wav	The granary is under attack.
+Granary_Destroyed.wav	The granary has been destroyed.
+Lord_Killed_01.wav	A Lord has been killed.
+Not_In_Demo.wav	Not available in the demo.
+Other_Warning1.wav	Place a keep to sight your castle, my liege.
+Other_Warning10.wav	Needs one more person.
+Other_Warning11.wav	needs two more people.
+Other_Warning12.wav	Work halted, my lord.
+Other_Warning2.wav	sight your granary sire.
+Other_Warning3.wav	Choose a keep and sight your castle, my liege.
+Other_Warning4.wav	Hasn'ts needed, Sire.
+Other_Warning5.wav	Recruits needed, Sire.
+Other_Warning6.wav	Weapons needed, Sire.
+Other_Warning7.wav	This building is currently functioning my lord.
+Other_Warning8.wav	This building has no labour, Sire.
+Other_Warning9.wav	A peasant is on his way.
+Placement_Warning1.wav	Not enough work is available to run this building.
+Placement_Warning10.wav	The granary is full, my lord.
+Placement_Warning11.wav	The stockpile is full, my lord.
+Placement_Warning12.wav	The armory is full, my lord.
+Placement_Warning15.wav	You can't do that, my lord.
+Placement_Warning16.wav	Can't place that there, my lord.
+Placement_Warning2.wav	needs to be placed adjacent to the stockpile.
+Placement_Warning3.wav	needs to be placed adjacent to the armory.
+Placement_Warning4.wav	Iron mine must be built on iron ore.
+Placement_Warning5.wav	Pitch rig must be built on oil in the marsh.
+Placement_Warning6.wav	needs to be placed adjacent to the granary.
+Placement_Warning8.wav	Too close to the enemy to build.
+Placement_Warning9.wav	Too close to the enemy for repair.
+Pop_Emigrate.wav	People are leaving the castle.
+Pop_Falling.wav	Your popularity is falling.
+Pop_Immigrate.wav	People are coming to the castle.
+Pop_Popularity1.wav	The people worship you, Sire.
+Pop_Popularity2.wav	The people love you, my lord.
+Pop_Popularity3.wav	that people hold you in greater steam, my lord.
+Pop_Popularity4.wav	Sentiment is warm towards you, my liege.
+Pop_Popularity5.wav	People are unsure of you, Si.
+Pop_Popularity6.wav	You are somewhat disliked, my lord.
+Pop_Popularity7.wav	The people load you, Sire.
+Pop_Popularity8.wav	I would stay inside and hide just now, sir.
+Pop_Rising.wav	your popularity is rising.
+Pop_Stable.wav	Your popularity is stable.
+Random_Events1.wav	A traveling fare has come to town, my lord.
+Random_Events10.wav	Our cows are struck down by a strange malady, my lord.
+Random_Events11.wav	Some outlaws from the woods have returned to our cause, my lord.
+Random_Events12.wav	The people rejoice at your forthcoming marriage, Sire.
+Random_Events13.wav	A jester has arrived at the castle liege. I have taken the liberty of offering him employment.
+Random_Events14.wav	I have alarming reports that lions are on the loose. People are scared, my lord.
+Random_Events2.wav	Plague has descended on your castle, your lordship.
+Random_Events3.wav	A pestilence is devastating our wheat crop sire.
+Random_Events4.wav	Our hop plants are overrun with hop weevil. The crop is ruined, Malish.
+Random_Events5.wav	Our apple orchards are barren, my lord. The people suspect witchcraft.
+Random_Events6.wav	Sire would cut his report that the recent drought has killed off many trees.
+Random_Events7.wav	Rabbits are breeding at an alarming rate leege. Our crops are threatened.
+Random_Events9.wav	Bandits are operating near the castle lordship.
+Resource_Need1.wav	What needed, my lord?
+Resource_Need10.wav	Not enough iron, my lord.
+Resource_Need11.wav	Oil stocks are too low, Sire.
+Resource_Need12.wav	Pitch needed.
+Resource_Need13.wav	More pitch is needed.
+Resource_Need14.wav	Not enough pitch, my lord.
+Resource_Need15.wav	H stocks are too low, Sire.
+Resource_Need16.wav	Gold needed.
+Resource_Need17.wav	More gold is needed.
+Resource_Need18.wav	Not enough gold, my lord.
+Resource_Need19.wav	Gold Stocks are too low sire.
+Resource_Need2.wav	Stone needed, my lord.
+Resource_Need20.wav	Wouldn't Stone need it?
+Resource_Need21.wav	wood-naded.
+Resource_Need22.wav	More wood is needed.
+Resource_Need23.wav	Not enough wood, my lord.
+Resource_Need24.wav	Woodstocks are too low, so yeah.
+Resource_Need25.wav	Stone-needed.
+Resource_Need26.wav	More stone is needed.
+Resource_Need27.wav	Enough stone my lord
+Resource_Need28.wav	Stone Stocks are too low, Sire.
+Resource_Need3.wav	All you're needed, my lord.
+Resource_Need4.wav	gold needed my lord
+Resource_Need5.wav	Pitched-nated, my lord.
+Resource_Need6.wav	Ops needed, my lord.
+Resource_Need7.wav	Resources needed, my lord.
+Resource_Need8.wav	or you're needed.
+Resource_Need9.wav	More oil is needed.
+Space_Warning1.wav	No granary build.
+Space_Warning2.wav	No stockpile built.
+Space_Warning3.wav	No armory built.
+Space_Warning4.wav	No space in the granary.
+Space_Warning5.wav	No space in the stockpile.
+Space_Warning6.wav	No space in the armory.
+Space_Warning7.wav	not enough goods.
+Space_Warning8.wav	not enough gold.
+Taxes_Constant.wav	No change in the Treasury Lord.
+Taxes_Decrease1.wav	We are losing a little money mileage.
+Taxes_Decrease2.wav	Our treasury is emptying.
+Taxes_Increase1.wav	Gold is flowing into the treasury sire.
+Taxes_Increase2.wav	Our gold stocks grow steadily, Sire.
+Taxes_Rate1.wav	You are spoiling as my lord!
+Taxes_Rate2.wav	Why, thank you, my lord!
+Taxes_Rate3.wav	A fair tax system all around.
+Taxes_Rate4.wav	Bit much to these taxes.
+Taxes_Rate5.wav	These taxes are unjust.
+Taxes_Rate6.wav	I can't pay that!
+Taxes_Rate7.wav	You've got to be joking!
+Taxes_Rate8.wav	Please, Sire, I have a family to support.
+Units_Warning1.wav	You do not have enough gold for apprentices.
+Units_Warning2.wav	You do not have enough gold to train a tunneler.
+Units_Warning3.wav	You do not have enough gold to train this unit.
+Units_warning4.wav	You do not have enough gold to hire this unit.
+placement_warning18.wav	Farms must be placed on oases.
