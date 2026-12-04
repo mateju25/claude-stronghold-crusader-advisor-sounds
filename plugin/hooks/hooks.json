@@ -1,6 +1,17 @@
 {
   "description": "Stronghold Crusader advisor sounds",
   "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/play.sh\" --turn-start",
+            "async": true
+          }
+        ]
+      }
+    ],
     "PermissionRequest": [
       {
         "hooks": [

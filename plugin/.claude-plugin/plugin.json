@@ -1,6 +1,6 @@
 {
   "name": "stronghold-advisor",
-  "version": "1.0.0",
-  "description": "Your Stronghold Crusader advisor announces Claude Code events: gold needed for permissions, victory on task completion, and more.",
+  "version": "2.0.0",
+  "description": "Stronghold Crusader voices for Claude Code events: the advisor or any of 16 AI lords. Gold needed for permissions, victory on task completion, and more.",
   "keywords": ["sounds", "hooks", "notifications"]
 }

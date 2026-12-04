@@ -1,7 +1,7 @@
 {
   "name": "claude-advisor-sounds",
   "owner": { "name": "local" },
-  "description": "Stronghold Crusader advisor voice lines for Claude Code",
+  "description": "Stronghold Crusader advisor and lord voice lines for Claude Code",
   "plugins": [
     {
       "name": "stronghold-advisor",

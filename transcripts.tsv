@@ -1,4 +1,39 @@
-file	transcript (auto, whisper base.en)
+file	transcript (auto, whisper base.en - may contain mistakes)
+ab_add_player_01.wav	Please be...
+ab_ally_death_01.wav	How the mighty fall, what will you do without me?
+ab_anger_01.wav	Ahh, my troops feel me.
+ab_anger_02.wav	Leave these walls boy, or you will pep for that.
+ab_boast_01.wav	This is how to do it, watch and learn, boy.
+ab_congrats_01.wav	Heaven's above, so you can fight.
+ab_extra_01.wav	Such stamina, my goodness, 24 hours and still going strong.
+ab_help_01.wav	The abbey is under siege. Send help.
+ab_helpsent_01.wav	These brothers are marching to your aid.
+ab_kick_player_01.wav	No!
+ab_nervous_01.wav	Take care. I am of an daktav man.
+ab_nervous_02.wav	I must not falter, I must be strong.
+ab_noattack_01.wav	A way with you boy, I've never had such a stupid idea.
+ab_noattack_02.wav	The brothers are meditating, they cannot be disturbed.
+ab_nohelp_01.wav	We will pray for you.
+ab_nohelp_02.wav	I don't think so. It's about time you learn to fight for yourself.
+ab_notsent_01.wav	Our humble church is not made of gold, you must use your own resources.
+ab_plead_01.wav	I will remember this defeat, and I will pay you back.
+ab_req_01.wav	The abbey is short of materials. Please deliver.
+ab_sent_01.wav	We have sent that which you require.
+ab_siege_01.wav	begin the siege, none shall stand in our path.
+ab_taunt_01.wav	My men come to cleanse your castle.
+ab_taunt_02.wav	I will soon teach you a valuable lesson, boy.
+ab_taunt_03.wav	Let's split that as weak with your take great care.
+ab_taunt_04.wav	You have little time left in this world. Prepare to meet your doom.
+ab_team_losing_01.wav	Our prize is slipping from our grasp, we must redouble our efforts!
+ab_team_winning_01.wav	These lands will soon be reunited under our enlightened governance.
+ab_thanks_01.wav	The goods have arrived.
+ab_vict_01.wav	A victory for me, I think. It is only a matter of time now, boy.
+ab_vict_02.wav	Another chink out of your armor.
+ab_vict_03.wav	You should never have crossed my path. Get ready.
+ab_vict_04.wav	I am slowly but surely going to rule this land.
+ab_willattack_01.wav	Agreed.
+Arabian_Attack.wav	Arabian forces are attacking.
+Arabian_Defeat.wav	Arabian forces have been defeated.
 Armoury_Attack.wav	The armory is under attack.
 Armoury_Destroyed.wav	The armory has been destroyed.
 Burning_01.wav	The enemy is burning our farms.
@@ -7,10 +42,76 @@ Burning_03.wav	The enemy is burning our minds.
 Burning_04.wav	The enemy is burning our pitch rigs.
 Burning_05.wav	The enemy is burning our castle.
 Burning_06.wav	The enemy is burning our woodcutters.
-Enemy_Attack2.wav	Outlying villages have seen a band of the rats' troops heading this way.
+ca_add_player_01.wav	YEAH! VIDEL!
+ca_ally_death_01.wav	Death comes for me. I am not afraid, but maybe you should be.
+ca_anger_01.wav	Ah! You test my patience! I will crush you yet!
+ca_anger_02.wav	What? You dare to invade my lands? You will pay dearly for this!
+ca_boast_01.wav	Am I too disposed of all our foes? Well, I expect nothing else.
+ca_congrats_01.wav	So you can fight a little. Well, fight a little harder!
+ca_extra_01.wav	You play like a lame camel. I am the skirmish master.
+ca_help_01.wav	The sons of pigs have been surrounded! Send me your fastest men!
+ca_helpsent_01.wav	Yet again, the caliph must show you how to fight!
+ca_kick_player_01.wav	Infidel!
+ca_nervous_01.wav	Remove your army from sight of my castle walls at once!
+ca_nervous_02.wav	Stay away from my lands, infidel. Stay away!
+ca_noattack_01.wav	Do you take me for a full infidel?
+ca_noattack_02.wav	No! You will not come on me as your servant!
+ca_nohelp_01.wav	Get yourself out of trouble!
+ca_nohelp_02.wav	I will not waste my men on you.
+ca_notsent_01.wav	You ask for the impossible!
+ca_plead_01.wav	You have not seen the last of me, and figure out!
+ca_req_01.wav	I need goods. Send me the following.
+ca_sent_01.wav	I have sent your goods.
+ca_siege_01.wav	Watch and learn, Infidel!
+ca_taunt_01.wav	Let the seas begin, take no prisoners, kill them all!
+ca_taunt_02.wav	The vultures are gathering! They circle over your pathetic castle!
+ca_taunt_03.wav	My victory is at hand. The desert will run with blood before this day is out.
+ca_taunt_04.wav	Prepare to die, Infidel.
+ca_team_losing_01.wav	You pathetic dog! You are losing us this war!
+ca_team_winning_01.wav	We do well, for all now fear the mighty caliph!
+ca_thanks_01.wav	You're good-derived!
+ca_vict_01.wav	You are weak, Infidel. My forces will ultimately bring you to your knees.
+ca_vict_02.wav	What's your back, Knight? What's your back?
+ca_vict_03.wav	Death is too good for you, you deserve worse.
+ca_vict_04.wav	They all fall before me, as you will soon.
+ca_willattack_01.wav	Yes!
+em_add_player_01.wav	Good meetings.
+em_ally_death_01.wav	I go to meet my maker, I trust he is a generous host, so long my trusted partner.
+em_anger_01.wav	Bye Thunder what a disaster!
+em_anger_02.wav	No, you attack my castle, you attack me, I may be forced to do something about it.
+em_boast_01.wav	Oh, I seem to have defeated someone. Well, how about that?
+em_congrats_01.wav	Oh, we're done! We're done! If only I had such skill as you!
+em_extra_01.wav	Time flies when you are having fun, it has certainly flown well today!
+em_help_01.wav	I am beset on all sides by the enemy. It would be best if you could come to my aid if you get a chance.
+em_helpsent_01.wav	My men will take care of you.
+em_kick_player_01.wav	I GO!
+em_nervous_01.wav	Oh, up to no good are we? Let's see what you can do then.
+em_nervous_02.wav	Things aren't going so well, are they? Still never mind.
+em_noattack_01.wav	Oh, too risky, I think far too risky!
+em_noattack_02.wav	I thank you for the invitation, but I must decline.
+em_nohelp_01.wav	My noble friend, it breaks my heart to see you like this, but I cannot come to your egg.
+em_nohelp_02.wav	My troops are tied up at the moment. Hold on, my friend.
+em_notsent_01.wav	It is a little difficult to send the codes right now, maybe later.
+em_plead_01.wav	Oh, blue thunder! Mother told me to be more careful! Still a better life awaits!
+em_req_01.wav	Our stores are most depleted. Could you spare us some goods?
+em_sent_01.wav	You shall have your supplies!
+em_siege_01.wav	I have sent the order to siege. We will gain another castle. Let's see!
+em_taunt_01.wav	Or really, better do something about your bothersome presence, I suppose.
+em_taunt_02.wav	This world is tiresome. You are tiresome. I will finish you off for good.
+em_taunt_03.wav	My date farms wilt, my camels grow barren, and you? Well, I can at least do something about you.
+em_taunt_04.wav	I have to put up with your irritating presence for too long. It is time to brush away the flies.
+em_team_losing_01.wav	We are in trouble, are we not? We may have to rethink our strategy.
+em_team_winning_01.wav	Our careful strategy is paying off my friend.
+em_thanks_01.wav	Many thanks to you, my honorable ally.
+em_vict_01.wav	Hot rain, what a fight!
+em_vict_02.wav	Oh, this is easy!
+em_vict_03.wav	I am sort of getting a taste for this war business. How about you?
+em_vict_04.wav	Oh, I apologize most sincerely. I am willing to easily.
+em_willattack_01.wav	You are right!
 Enemy_attack17.wav	A small party of infidels are heading to the castle.
 Enemy_attack18.wav	Outlying villages have seen infidels hitting this way.
 Enemy_attack19.wav	Scout's report, a large force of the infidel, marching towards us.
+Enemy_Attack2.wav	Outlying villages have seen a band of the rats' troops heading this way.
 Enemy_attack20.wav	Danger my lord, a massive army of the Enfidl, will soon be upon us.
 Enemy_attack21.wav	A small party of Arabian troops are heading to the castle.
 Enemy_attack22.wav	Outlying villages have seen Arabian soldiers heading this way.
@@ -28,6 +129,39 @@ Food_Warning2.wav	Granary stocks are very low Sire.
 Food_Warning3.wav	We are almost out of food sire.
 Food_Warning4.wav	No food distributed this month.
 Food_Warning5.wav	The granary is empty, Sire.
+fr_add_player_01.wav	At last!
+fr_ally_death_01.wav	The sun has set on my empire, you must carry the torch forward without me.
+fr_anger_01.wav	The siege is lost, but the war is far from over.
+fr_anger_02.wav	my castle crumbles, but my will does not. You will not distract me so easily.
+fr_boast_01.wav	My army has today vanquished one of our enemies. We are winning my friend.
+fr_congrats_01.wav	Your army does well. We have brought another enemy to their knees.
+fr_extra_01.wav	The time is late, my lord. Surely you go very. Why don't we retire and fight another day?
+fr_help_01.wav	The enemy are at my gates. I need reinforcements badly.
+fr_helpsent_01.wav	My army marches to your aid.
+fr_kick_player_01.wav	No!
+fr_nervous_01.wav	We are prepared, come at us, you will fail.
+fr_nervous_02.wav	The Imperial Plan looks tired, time for a new strategy.
+fr_noattack_01.wav	This is madness! Do you really think this is a good idea?
+fr_noattack_02.wav	No, this does not fit in with my plans.
+fr_nohelp_01.wav	I have no troops to send you.
+fr_nohelp_02.wav	My troops are needed elsewhere.
+fr_notsent_01.wav	At this time, I cannot send you any supplies.
+fr_plead_01.wav	So, this is the day the Empire loses its emperor.
+fr_req_01.wav	The Empire has need of the following goods.
+fr_sent_01.wav	Your supplies have been sent.
+fr_siege_01.wav	My army is ready, soon another castle will fall to us.
+fr_taunt_01.wav	The time for action is upon us. My army marches.
+fr_taunt_02.wav	Make ready your army. It is time for war.
+fr_taunt_03.wav	Today we fight, today we were win.
+fr_taunt_04.wav	history is in the air, watch as it unfolds before you.
+fr_team_losing_01.wav	We are in great peril, my friend. Unless we are soon, we are lost.
+fr_team_winning_01.wav	Our alliance grows stronger by the day, my friend.
+fr_thanks_01.wav	The Empire is grateful for your dispatch.
+fr_vict_01.wav	Your troops fought before the Imperial Army. Give it up, can't you see you at last?
+fr_vict_02.wav	Remove from strength to strength.
+fr_vict_03.wav	The Emperor regrets your demise. You should never have entered the contest.
+fr_vict_04.wav	The Empire claims another, so the story unfolds.
+fr_willattack_01.wav	Good plan!
 Game_Paused.wav	Game paused.
 Game_Running.wav	Game running.
 General_Fear1.wav	You are truly the cruelest tyrant in the kingdom, your lordship.
@@ -113,7 +247,75 @@ General_Warning7.wav	The enemy's ladders are on our walls.
 General_Warning9.wav	A bear is attacking our people.
 Granary_Attack.wav	The granary is under attack.
 Granary_Destroyed.wav	The granary has been destroyed.
+infidel_Attack.wav	The infidels are attacking.
+infidel_Defeat.wav	The infidels have been defeated.
 Lord_Killed_01.wav	A Lord has been killed.
+ma_add_player_01.wav	What the hell?!
+ma_ally_death_01.wav	Oh, looks like I'm a goner! It's up to you now, old man!
+ma_anger_01.wav	Bad tactics on my part, what? Better hunting next time.
+ma_anger_02.wav	No! The castle seems to be under attack!
+ma_boast_01.wav	Oh, just choked up another one! Ha, ha, ha!
+ma_congrats_01.wav	Well done, old bean, another blightie gets his come up and swelled on!
+ma_extra_01.wav	Have you noticed how time seems to stand still in this damned desert what?
+ma_help_01.wav	In a bit of a sticky situation, the M couldn't lend a hand, could you?
+ma_helpsent_01.wav	The camel is coming, old man! Hang on in there!
+ma_kick_player_01.wav	BOTTER!
+ma_nervous_01.wav	It's looking a bit dicey, boys! Look lively!
+ma_nervous_02.wav	Things are going a bit pear-shaped, what?
+ma_noattack_01.wav	Ooooh, too dicey! Far too dicey!
+ma_noattack_02.wav	Request denied, I'm afraid old man.
+ma_nohelp_01.wav	A bit of a pickle myself, actually, I can't help!
+ma_nohelp_02.wav	Afraid I'm going to have to kibosh your request this time, old thing? Sorry!
+ma_notsent_01.wav	The first thing is, need the goods here, concept, sorry.
+ma_plead_01.wav	Fiddle sticks! Lost again! Damn it!
+ma_req_01.wav	Bit short on some of the basics, old man. Eh, couldn't see me right, could you?
+ma_sent_01.wav	Be a pleasure, sending them now!
+ma_siege_01.wav	Oh, if we go, it's siege time!
+ma_taunt_01.wav	Soldiers, to arms, we ride to victory!
+ma_taunt_02.wav	And it won't be a pity battle, so look lively boys!
+ma_taunt_03.wav	We fight for the honor of those that have gone before!
+ma_taunt_04.wav	I trust this will be a fair fight!
+ma_team_losing_01.wav	Too bad old man, too bad, looks like we're goners in this one.
+ma_team_winning_01.wav	The war's going spivingly, eh, what?
+ma_thanks_01.wav	Spipping! Your goods arrive just in time!
+ma_vict_01.wav	We've carried the day! Good work, lads!
+ma_vict_02.wav	That's it! Classic guerrilla tactics! That's what we like!
+ma_vict_03.wav	No, dear! Well, that wasn't very clever of you, old man!
+ma_vict_04.wav	One more bites the dash, day one! Ha ha ha!
+ma_willattack_01.wav	absolute look at
+ni_add_player_01.wav	Take care!
+ni_ally_death_01.wav	Our butt is at an end.
+ni_anger_01.wav	Stinking breath of the North, do not try and escape your fate.
+ni_anger_02.wav	You make chop off the hand, but we will go another foot.
+ni_boast_01.wav	We have one less enemy to deal with.
+ni_congrats_01.wav	That's what less, well done.
+ni_extra_01.wav	The serpent's lips is it time for bed.
+ni_help_01.wav	If you value my help, help me now.
+ni_helpsent_01.wav	What black death comes for your enemies?
+ni_kick_player_01.wav	God!
+ni_nervous_01.wav	Watch your back full.
+ni_nervous_02.wav	Like the tower river grasses I bend in the wind.
+ni_noattack_01.wav	My warriors fear nothing, but I will not throw away their lives so cheaply.
+ni_noattack_02.wav	I will attack, but not now. I will decide when the time is right.
+ni_nohelp_01.wav	You muck me.
+ni_nohelp_02.wav	No, you must find your own path.
+ni_notsent_01.wav	You would take the last crumbs from my plate! Be gone!
+ni_plead_01.wav	Bye!
+ni_req_01.wav	I need supplies.
+ni_sent_01.wav	I will be generous, this time.
+ni_siege_01.wav	My black mist will soon engulf another devil's fortress.
+ni_taunt_01.wav	When the sun is at its highest, you will feel the heat of my breath.
+ni_taunt_02.wav	You have nowhere to hide, nowhere to run.
+ni_taunt_03.wav	Slowly, invisibly, your death will come upon you.
+ni_taunt_04.wav	My men are faster than the wind O'Hater than the snake You are right to fear them
+ni_team_losing_01.wav	We wither like snakes under the desert sun.
+ni_team_winning_01.wav	The Devil's burned in the heat of our fire!
+ni_thanks_01.wav	I have them.
+ni_vict_01.wav	Your end is coming. It runs towards you and you hear it.
+ni_vict_02.wav	Does it please you to watch your castle fall about you?
+ni_vict_03.wav	It is, as I said, is it not? You may rot.
+ni_vict_04.wav	I have silenced another.
+ni_willattack_01.wav	Yes!
 Not_In_Demo.wav	Not available in the demo.
 Other_Warning1.wav	Place a keep to sight your castle, my liege.
 Other_Warning10.wav	Needs one more person.
@@ -127,12 +329,70 @@ Other_Warning6.wav	Weapons needed, Sire.
 Other_Warning7.wav	This building is currently functioning my lord.
 Other_Warning8.wav	This building has no labour, Sire.
 Other_Warning9.wav	A peasant is on his way.
+pg_add_player.wav	LAUGHTER
+pg_anger_01.wav	You mess with me, you'll pay, you'll pay!
+pg_anger_02.wav	I will kill you! I will kill you!
+pg_anger_03.wav	No! No! No! No! This doesn't have to look big! Oh, no! No!
+pg_anger_04.wav	I'll smash you to pieces, it's a little bitty pieces.
+pg_kick_player.wav	Woo!
+pg_plead_01.wav	No! No! Pig not die! No! No!
+pg_plead_02.wav	Help! Help! My whole life!
+pg_plead_03.wav	P-pig not like this, might be piggin' trouble!
+pg_plead_04.wav	What's wrong? What's happening to me?
+pg_taunt_01.wav	I'll come and kill you!
+pg_taunt_02.wav	No prisoners, everyone dies!
+pg_taunt_03.wav	You are pig food, my men will crack your bones.
+pg_taunt_04.wav	Blow the horn, bang the drum, the pig is coming to town!
+pg_taunt_05.wav	How do you want to die? I've lots of ideas to put to you.
+pg_taunt_06.wav	Lara Wai a little chicken, I'll go to clip your wings! Waaaaaaah!
+pg_taunt_07.wav	Stamp, stamp, stamp, that's me on your head, I will crush you!
+pg_taunt_08.wav	The pigs men know no fear, the pigs men are almost here, there's gonna be trouble, no no no
+pg_vict_01.wav	I win! I win! I win! No one beats the pig!
+pg_vict_02.wav	This is too easy. Fight harder!
+pg_vict_03.wav	Pig wins again, get ready to die, slowly.
+pg_vict_04.wav	You die, I'll scone you alive, myself, heh heh heh heh heh heh heh
+ph_add_player_01.wav	Maybe we should...
+ph_ally_death_01.wav	Oh, wretched day, my glorious son is put out, fight on my noble ally, fight on.
+ph_anger_01.wav	We are defeated! How! I am surrounded by fools!
+ph_anger_02.wav	Moonju, the black-hearted enemy attacks a very stone of our castle!
+ph_boast_01.wav	We marched tirelessly to victory my noble ally. This very day I have dispatched another of our enemies.
+ph_congrats_01.wav	Our lion's best fruit. Bravo, brave ally. Bravo.
+ph_extra_01.wav	All of France solutes your garage.
+ph_help_01.wav	I am surrounded, send your armies to my aid!
+ph_helpsent_01.wav	I will send my finest nights to your head.
+ph_kick_player_01.wav	Adieu.
+ph_nervous_01.wav	The enemy is upon us. We must be brave. We must not falter. All steady. All steady.
+ph_nervous_02.wav	Our plans are in tatters, what is a thing to do?
+ph_noattack_01.wav	No, I'm afraid I couldn't possibly attack.
+ph_noattack_02.wav	Oh, too boring! Please don't bother me with your silly requests!
+ph_nohelp_01.wav	Help you. With water. Are you blind? My nights are all dead.
+ph_nohelp_02.wav	No, my nads don't want to, and I think they are right.
+ph_notsent_01.wav	Oh no, I need these things myself.
+ph_plead_01.wav	A darkness as descended on my castle. I am lost.
+ph_req_01.wav	We are short of supplies. We request you send the following.
+ph_sent_01.wav	Your petty request has been dealt with.
+ph_siege_01.wav	My noblemen are adoning their armor. Soon they will be ready to siege.
+ph_taunt_01.wav	My nuts will ride you down. Charge!
+ph_taunt_02.wav	Let battle commence my noblemen are anxious for glory.
+ph_taunt_03.wav	Unfurl the banners. Put on your armor. That's a fighting comment
+ph_taunt_04.wav	This is a day for honor, for virtue, long made last.
+ph_team_losing_01.wav	Oh, I'd lose interest in this silly conflict.
+ph_team_winning_01.wav	Oh, glorious day, I shall rule over the whole of this fair land.
+ph_thanks_01.wav	you are most generous, your supplies have arrived safely.
+ph_vict_01.wav	a glorious victory, the armies of France triumphed.
+ph_vict_02.wav	What garage, what bravery, right on my noble knights, right on.
+ph_vict_03.wav	You are defeated, but do not trouble yourself, my lord. You are bested, as a bastard.
+ph_vict_04.wav	Prepare the feast, our armies triumph again.
+ph_willattack_01.wav	UN-MAT-UN-OR!
+Pig_Attack.wav	The pigs' troops are attacking.
+Pig_Defeat.wav	The pigs' troops have been defeated.
 Placement_Warning1.wav	Not enough work is available to run this building.
 Placement_Warning10.wav	The granary is full, my lord.
 Placement_Warning11.wav	The stockpile is full, my lord.
 Placement_Warning12.wav	The armory is full, my lord.
 Placement_Warning15.wav	You can't do that, my lord.
 Placement_Warning16.wav	Can't place that there, my lord.
+placement_warning18.wav	Farms must be placed on oases.
 Placement_Warning2.wav	needs to be placed adjacent to the stockpile.
 Placement_Warning3.wav	needs to be placed adjacent to the armory.
 Placement_Warning4.wav	Iron mine must be built on iron ore.
@@ -166,6 +426,8 @@ Random_Events5.wav	Our apple orchards are barren, my lord. The people suspect wi
 Random_Events6.wav	Sire would cut his report that the recent drought has killed off many trees.
 Random_Events7.wav	Rabbits are breeding at an alarming rate leege. Our crops are threatened.
 Random_Events9.wav	Bandits are operating near the castle lordship.
+Rat_Attack.wav	The rats' troops are attacking.
+Rat_Defeat.wav	the rats' troops have been defeated.
 Resource_Need1.wav	What needed, my lord?
 Resource_Need10.wav	Not enough iron, my lord.
 Resource_Need11.wav	Oil stocks are too low, Sire.
@@ -194,6 +456,151 @@ Resource_Need6.wav	Ops needed, my lord.
 Resource_Need7.wav	Resources needed, my lord.
 Resource_Need8.wav	or you're needed.
 Resource_Need9.wav	More oil is needed.
+ri_add_player_01.wav	Well done!
+ri_ally_death_01.wav	I have fallen in battle. You must now lead the fight, my lord.
+ri_anger_01.wav	Bravely done! You fight like a man!
+ri_anger_02.wav	Fine, you can bring down a few buildings. How about a fair fight?
+ri_boast_01.wav	Our cause has been furthered. Another false lord has fallen before me.
+ri_congrats_01.wav	Good work, my lord. We are royally impressed at your accomplishment.
+ri_extra_01.wav	When the lion sleeps, so must you. It's time for bed.
+ri_help_01.wav	The royal standard is in grave peril! You must fly to my aid!
+ri_helpsent_01.wav	I have sent some men to help you.
+ri_kick_player_01.wav	Afraid?
+ri_nervous_01.wav	My walls are strong. My men are in good heart. Bring on your slings and arrows.
+ri_nervous_02.wav	Events have come to a pretty pass when a king must cower in his castle, but cower I must.
+ri_noattack_01.wav	You jest, my lord. None but a fool would undertake such a venture.
+ri_noattack_02.wav	I have more important plans, my lord. I leave this honor to you.
+ri_nohelp_01.wav	These are lean times, my lord. I cannot help you.
+ri_nohelp_02.wav	Courage my lord, courage! You must stand alone for now!
+ri_notsent_01.wav	I find myself in short supply. I cannot send your goods.
+ri_plead_01.wav	So, I am bested and my poor bones must rest in these wretched sands.
+ri_req_01.wav	We are in short supply of the following provisions. Can you supply them?
+ri_sent_01.wav	Your goods have already been dispatched.
+ri_siege_01.wav	Another siege draws close, my friend. My men are in great heart.
+ri_taunt_01.wav	My men are eager for battle and so am I, prepare to fight!
+ri_taunt_02.wav	My banner will fly atop your keep before this day is out.
+ri_taunt_03.wav	The desert is a cruel place to fight. Are you sure you have the heart for it?
+ri_taunt_04.wav	Gird your loins, sharpen your steel. You will soon be tested.
+ri_team_losing_01.wav	These are desperate times, my lord. You will need all your courage in the days that lie ahead.
+ri_team_winning_01.wav	The smell of victory is in the air, my friend.
+ri_thanks_01.wav	Your supply, caravan, has arrived. Thank you, my lord.
+ri_vict_01.wav	Victory! The lion roars once more!
+ri_vict_02.wav	War is a dangerous game, my lord, as you are finding out.
+ri_vict_03.wav	My royal banner rises over your domain. Rightful order is restored.
+ri_vict_04.wav	Sound the fanfare! The royal armies are victorious once more!
+ri_willattack_01.wav	I much.
+rt_add_player.wav	AHHHHH!
+rt_anger_01.wav	Ahhh! My stupid troops come. Won't. Ah, they didn't follow my foolproof plan.
+rt_anger_02.wav	Oh, bother it and, and, and, and, oh, oh, I lost the game.
+rt_anger_03.wav	Not again! I don't believe it! I'm surrounded by idiots! How can you have beaten my troops?
+rt_anger_04.wav	The world has gone crazy! I should have destroyed you!
+rt_kick_player.wav	AHHH!
+rt_plead_01.wav	Please, please, please, please, please, don't hurt me, please.
+rt_plead_02.wav	No. No. Not little ratty. It wasn't me. It was the others. They made me do it.
+rt_plead_03.wav	things are going well, aren't they? Yes, I think they must be here.
+rt_plead_04.wav	No need to panic, Lattie. No need to panic. So I can't stay calm.
+rt_taunt_01.wav	You, impurant, upstart, I shall take great delight in dispatching you myself.
+rt_taunt_02.wav	Oh, yes. I bet now you're worried. My imperial troops will soon be upon you.
+rt_taunt_03.wav	My instructions have been given, my plans have been made, no one will escape from your pathetic settlement.
+rt_taunt_04.wav	You fool! You will soon pay for meddling in the affairs of your superiors!
+rt_taunt_05.wav	Frightened? The glorious forces of depuse will brush you aside, as I would brush a fly from my arm.
+rt_taunt_06.wav	prepare to grovel before me in my court. You do not have what it takes to defeat the likes of me!
+rt_taunt_07.wav	Oh! About to retreat, are we? Well, it's no use groveling now.
+rt_taunt_08.wav	Aha! I, the mighty depuse, your nemesis, will soon triumph over your so-called army!
+rt_vict_01.wav	But he wins again. But he wins again.
+rt_vict_02.wav	My plans weren't perfectly, you are no match for me.
+rt_vict_03.wav	I am victorious, and that's for you!
+rt_vict_04.wav	So, my glorious army, triumphs again, you are history!
+sa_add_player_01.wav	Welcome.
+sa_ally_death_01.wav	I am lost my friend. You must continue the struggle without me.
+sa_anger_01.wav	By all that holy you fight well. Too well, I fear.
+sa_anger_02.wav	Ahhh, you are indeed a thorn in my side.
+sa_boast_01.wav	I have dispatched another of our enemies, my friend. The struggle continues.
+sa_congrats_01.wav	You fight well, my friend. You have struck a mighty blow for our cause.
+sa_extra_01.wav	We have a saying, when the camel sings, it is time to leave the oasis.
+sa_help_01.wav	I am in grave danger, my friend. I have great need of your help.
+sa_helpsent_01.wav	The man you need will be sent.
+sa_kick_player_01.wav	Farewell.
+sa_nervous_01.wav	As I look about, I take little comfort. I must not fail my people.
+sa_nervous_02.wav	Hmm. The situation looks grave indeed. Maybe a change of plan is needed.
+sa_noattack_01.wav	That would be most unwise.
+sa_noattack_02.wav	The time to strike is not yet upon us, my young friend.
+sa_nohelp_01.wav	it would be a futile act. I'm sorry I cannot help.
+sa_nohelp_02.wav	I dearly wish I could help, but alas, I am unable.
+sa_notsent_01.wav	Unfortunately, I have need of such goods myself.
+sa_plead_01.wav	You are mighty in battle, but are you just as well? I put myself at your mercy.
+sa_req_01.wav	I have need of supplies, is it possible for you to send the following goods to me?
+sa_sent_01.wav	The goods will be sent, my friend.
+sa_siege_01.wav	My force is already. Our enemies' walls will fall to dust.
+sa_taunt_01.wav	The signs of time are running out for you, my friend.
+sa_taunt_02.wav	as the hawk would hunt the rabbit, so I shall hunt you.
+sa_taunt_03.wav	your barbaric ways, your cruel plans. You are too transparent, my friend.
+sa_taunt_04.wav	I am not a vindictive man. Once you are my prisoner, you shall live. Maybe you will tend my camels.
+sa_team_losing_01.wav	If the skies darken over both our castles, we must take great care.
+sa_team_winning_01.wav	Our star is in the ascendant, my friend.
+sa_thanks_01.wav	I have received your goods. Many thanks, my friend.
+sa_vict_01.wav	You are clearly no match for my forces, given now my friend.
+sa_vict_02.wav	My forces have struck another blow against you. This is but the beginning of the end for you, my friend.
+sa_vict_03.wav	The desert is no place for you. Go home, my friend. Go home.
+sa_vict_04.wav	as it must be, another has fallen before me.
+sa_willattack_01.wav	This is wise.
+sh_add_player_01.wav	are revenge.
+sh_ally_death_01.wav	Oops. Well, I'm off. Watch yourself. He'll need it.
+sh_anger_01.wav	Blast and thunder, you ask for a simple task to be done, and what you get.
+sh_anger_02.wav	Hey, that's my castle you're destroying. Go away!
+sh_boast_01.wav	That's how to do it. Watch and learn.
+sh_congrats_01.wav	Super, you've killed someone.
+sh_extra_01.wav	You are truly the cruelest lord in the land. Now how many times have I heard that?
+sh_help_01.wav	Help! I'm surrounded! No, really! Help!
+sh_helpsent_01.wav	I've sent some troops to rescue you. They're my best ones. Honest.
+sh_kick_player_01.wav	Idiot.
+sh_nervous_01.wav	Um, why don't you go and play with someone else?
+sh_nervous_02.wav	Oh, running out of cash again. Fetch me the tax collector.
+sh_noattack_01.wav	Oh, what a great idea. I don't think so.
+sh_noattack_02.wav	No. Do your own dirty work.
+sh_nohelp_01.wav	Do I look like I can help you?
+sh_nohelp_02.wav	Need rescuing, do we? Sorry.
+sh_notsent_01.wav	I'm the sheriff, not Father Christmas, buzz off!
+sh_plead_01.wav	Lost again.
+sh_req_01.wav	ally. Couldn't send me some goods, could you?
+sh_sent_01.wav	My generosity will be the death of me.
+sh_siege_01.wav	Another poor fool is about to lose his home.
+sh_taunt_01.wav	Oh, well, if it isn't the great warrior himself, on guard.
+sh_taunt_02.wav	Are you a man or a mouse? I don't know why I asked the question, prepare to squeak.
+sh_taunt_03.wav	Your days of glory are at an end. Prepare for a bit of humble pie.
+sh_taunt_04.wav	Long live the future king. Oh, that's me, by the way.
+sh_team_losing_01.wav	Play a little harder, can't you? Dying is not one of my strong points.
+sh_team_winning_01.wav	Looks like we're about to win ourselves some sand. Fantastic.
+sh_thanks_01.wav	Great. Thanks for the goods.
+sh_vict_01.wav	Ah, sweet victory, want to give in now?
+sh_vict_02.wav	Another glorious triumph for my honorable lads, and what do you think?
+sh_vict_03.wav	Haha, what a player. Try someone simpler next time.
+sh_vict_04.wav	Another annoying fool gets his ascending orders.
+sh_willattack_01.wav	if I must.
+sn_add_player.wav	Ha ha ha ha.
+sn_anger_01.wav	Why are you here? You are ruining my plans. Why don't you go away?
+sn_anger_02.wav	Not again! I am sick of your persistence! Next time you will not be so lucky!
+sn_anger_03.wav	Ahhh! You severely try my patience! I will remove you yet.
+sn_anger_04.wav	Who are you to challenge me and my right to rule in these lands?
+sn_kick_player.wav	Hahaha.
+sn_plead_01.wav	Oh, spare me. I wanted only to be your ally. Really, I did.
+sn_plead_02.wav	My most gracious Lord, spare my life. You misunderstand me.
+sn_plead_03.wav	Oh, I think I might just...
+sn_plead_04.wav	Ah, time to leave.
+sn_taunt_01.wav	Ah, yes, it's time to die.
+sn_taunt_02.wav	Presently, swiftly, I shall be upon you.
+sn_taunt_03.wav	It's over my friend, let's face it, you've lost.
+sn_taunt_04.wav	Still alive? Well, not for much longer.
+sn_taunt_05.wav	Can you hear it, hmm? That's your death, drawing near.
+sn_taunt_06.wav	Too bad you must die, I was enjoying our little game.
+sn_taunt_07.wav	Ah, the little hero, well I may have a surprise for you.
+sn_taunt_08.wav	Oh, it's you. You're kind of persistent, aren't you?
+sn_vict_01.wav	Oh dear, you seem to have lost, never mind. Why don't you try again?
+sn_vict_02.wav	Am I victorious? Oh yes, I am!
+sn_vict_03.wav	Lost again, have we? Maybe you are not up to the job, hmm?
+sn_vict_04.wav	Me winning all the time really is getting rather tiresome.
+Snake_Attack.wav	The snakes' troops are attacking.
+Snake_Defeat.wav	The snake's troops have been defeated.
 Space_Warning1.wav	No granary build.
 Space_Warning2.wav	No stockpile built.
 Space_Warning3.wav	No armory built.
@@ -202,6 +609,39 @@ Space_Warning5.wav	No space in the stockpile.
 Space_Warning6.wav	No space in the armory.
 Space_Warning7.wav	not enough goods.
 Space_Warning8.wav	not enough gold.
+su_add_player_01.wav	Ohh.
+su_ally_death_01.wav	The Sultan will rest tonight with the stars, I will watch kindly over you.
+su_anger_01.wav	This guy was not bright for this sultan today.
+su_anger_02.wav	The olive branches weep at the sultan's loss.
+su_boast_01.wav	The lamb has fallen to the Sultan's beak.
+su_congrats_01.wav	Your fire burns bright, right on my trusted ally.
+su_extra_01.wav	When the suns run freely over the marble stair, the hour is long in the day.
+su_help_01.wav	The vultures fly high over my fortress, turn your gaze towards me.
+su_helpsent_01.wav	I am told my men are fierce. May they fight like tigers for you.
+su_kick_player_01.wav	Oh, dear!
+su_nervous_01.wav	The red sky approaches the Sultan's fortress.
+su_nervous_02.wav	The pond is dying in the sultans' oasis.
+su_noattack_01.wav	Alas, poor Sultan is afraid. He cannot move.
+su_noattack_02.wav	maybe tomorrow or another day, but not now my hero, not now.
+su_nohelp_01.wav	I sleep the sleep of the ancient ones, and am too deep in slumber.
+su_nohelp_02.wav	The omens are poor, yet I cannot help the sultan weeps for you.
+su_notsent_01.wav	sand is sand and bone is bone. My cabbles will stay tethered.
+su_plead_01.wav	as all must slip the slip of the ancients. So must the poor Sultan.
+su_req_01.wav	We are in need of that which you most surely possess.
+su_sent_01.wav	Yes, yes, I have what you need.
+su_siege_01.wav	My loyal tigers are ready to pounce. Last night I dreamt of sweet victory.
+su_taunt_01.wav	The desert wind blows hard towards your home.
+su_taunt_02.wav	Dove is resting, the Falcon takes flight.
+su_taunt_03.wav	I watch these stars and they do not look kindly down on you.
+su_taunt_04.wav	The Camels are restless, a bad omen for you, I think.
+su_team_losing_01.wav	The moon grows tall, but who will save us now?
+su_team_winning_01.wav	I see the moon is bright tonight. How long may we reign?
+su_thanks_01.wav	Oh, bounteous joy! Your ship has arrived!
+su_vict_01.wav	The lion has roared. He will speak again.
+su_vict_02.wav	The serpent bites those who wear no shoes.
+su_vict_03.wav	a swift passage to heaven for these sultans enemies.
+su_vict_04.wav	The sultan sings, and the jackal falls in the forest.
+su_willattack_01.wav	if you will it.
 Taxes_Constant.wav	No change in the Treasury Lord.
 Taxes_Decrease1.wav	We are losing a little money mileage.
 Taxes_Decrease2.wav	Our treasury is emptying.
@@ -219,4 +659,60 @@ Units_Warning1.wav	You do not have enough gold for apprentices.
 Units_Warning2.wav	You do not have enough gold to train a tunneler.
 Units_Warning3.wav	You do not have enough gold to train this unit.
 Units_warning4.wav	You do not have enough gold to hire this unit.
-placement_warning18.wav	Farms must be placed on oases.
+wa_add_player_01.wav	Yes!
+wa_ally_death_01.wav	Slain! What hope for you now? None!
+wa_anger_01.wav	MY WARRIES HAVE FAILED ME! AHHHHH!
+wa_anger_02.wav	Leave my castle alone, you ratcheting man!
+wa_boast_01.wav	Another force before me, while you, my ally, look on as usual.
+wa_congrats_01.wav	You have killed one of our enemies. Next time, leave them to me!
+wa_extra_01.wav	Red sky at night, Wazir's delight.
+wa_help_01.wav	The forces of darkness arranged before me ride swiftly to my rescue.
+wa_helpsent_01.wav	My warriors rushed your aid, little boy.
+wa_kick_player_01.wav	Ah!
+wa_nervous_01.wav	disperse your troops. What are they doing here outside my castle?
+wa_nervous_02.wav	We are weak. We will be strong.
+wa_noattack_01.wav	Do not ask me to attack! It will be certain death, and you know it!
+wa_noattack_02.wav	Not until I judge the time will be right before I will attack.
+wa_nohelp_01.wav	I cannot help get yourself out of trouble.
+wa_nohelp_02.wav	So, now you are begging me for help. Don't waste your breath.
+wa_notsent_01.wav	I have no goods to spare for you.
+wa_plead_01.wav	This was not foretold. I should not buy. No!
+wa_req_01.wav	Send me these goods!
+wa_sent_01.wav	Here are your goods. Do not waste them.
+wa_siege_01.wav	Stone will crumble. The desert will run red. Our enemy stronghold will fall before nightfall.
+wa_taunt_01.wav	May the sun bake your blood, and the wind blind your eyes.
+wa_taunt_02.wav	Hear the desert's call. It seems of your destruction.
+wa_taunt_03.wav	I WILL STRIKE YOU DOWN!
+wa_taunt_04.wav	Your destruction has long been foretold, and its time has now come.
+wa_team_losing_01.wav	You fight like a lame camel! You are losing me this war!
+wa_team_winning_01.wav	Not long to wait, before we shall rule this desert.
+wa_thanks_01.wav	Your goods arrived.
+wa_vict_01.wav	A mighty victory! Your fate reveals itself!
+wa_vict_02.wav	Once more, my men lay waste to your monuments.
+wa_vict_03.wav	Hahahahaha! Narn me stand in the shadow of the bazir! Certainly not you, anyway.
+wa_vict_04.wav	They fall like flies in the face of one true army!
+wa_willattack_01.wav	You better be right!
+wf_add_player.wav	AAAAAAHHHHH
+wf_anger_01.wav	You anger me, you will pay dearly.
+wf_anger_02.wav	Damn you boy, I will have revenge.
+wf_anger_03.wav	Ah! Watch your back! You will feel thy bite!
+wf_anger_04.wav	Is there no one who will rid me of your irritating presence?
+wf_kick_player.wav	AHHH!
+wf_plead_01.wav	Kill me now, I will not kneel before you.
+wf_plead_02.wav	I shall return, you have not seen the last of me.
+wf_plead_03.wav	Maybe I have underestimated you a little.
+wf_plead_04.wav	You fight better than your father! I'll give you that!
+wf_taunt_01.wav	Your time on this earth is limited. Time to say your prayers.
+wf_taunt_02.wav	I will kill you soon, you and all your vermin.
+wf_taunt_03.wav	You have caused me much grief, and now I intend to repay that debt.
+wf_taunt_04.wav	I will tear down your castle. Stone by stone if I have to, but I will have your head.
+wf_taunt_05.wav	My men approach, you will trouble me no more.
+wf_taunt_06.wav	Soon you will see what it means to wage real warfare.
+wf_taunt_07.wav	I am sick of your interference in my affairs, this time you will die.
+wf_taunt_08.wav	Like your father before you, you are no match for me, boy.
+wf_vict_01.wav	I win, you lose.
+wf_vict_02.wav	You are weak and not fit to command an army.
+wf_vict_03.wav	Just like your father before you, you fall before me.
+wf_vict_04.wav	It gives me great pleasure to announce, you're finished!
+Wolf_Attack.wav	The wolf's troops are attacking!
+Wolf_Defeat.wav	the waltz troops had been defeated.

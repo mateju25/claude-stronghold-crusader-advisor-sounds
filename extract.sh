@@ -8,10 +8,10 @@ src="$game/fx/speech"
 [ -d "$src" ] || { echo "not found: $src" >&2; exit 1; }
 out="$here/plugin/sounds"
 rm -rf "$out"
-while read -r cat file; do
-  [[ -z "$cat" || "$cat" == \#* ]] && continue
-  mkdir -p "$out/$cat"
-  # game files are IMA ADPCM; convert to plain PCM so any player handles them
-  ffmpeg -nostdin -v error -y -i "$src/$file" -c:a pcm_s16le "$out/$cat/${file%.wav}.wav"
+while read -r char cat file; do
+  [[ -z "$char" || "$char" == \#* ]] && continue
+  mkdir -p "$out/$char/$cat"
+  # copied as-is (IMA ADPCM), ~4x smaller than PCM
+  cp "$src/$file" "$out/$char/$cat/"
 done < "$here/sounds.map"
-echo "extracted $(find "$out" -name '*.wav' | wc -l) clips into $out"
+echo "extracted $(find "$out" -name '*.wav' | wc -l) clips for $(ls "$out" | wc -l) characters into $out"
